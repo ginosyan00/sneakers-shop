@@ -1,0 +1,338 @@
+[
+  {
+    "_id": "prod_1",
+    "name": "Air Max 270",
+    "brand": "Nike",
+    "price": 150,
+    "originalPrice": 230,
+    "discount": 35,
+    "description": "🔥 SALE! Was $230, now only $150! Save $80 (35% OFF) 🔥 The Nike Air Max 270 delivers visible cushioning under every step. The sleek, running-inspired design pairs airy mesh with durable materials for a fresh look.",
+    "images": [
+      "https://static.nike.com/a/images/t_PDP_864_v1,f_auto,q_auto:eco/2ed73ce2-b0d0-4806-bb97-0981a8977369/air-max-270-mens-shoes-KkLcGR.png",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Black", "White", "Red", "Blue"],
+    "category": "running",
+    "stockQuantity": 50,
+    "featured": true,
+    "inStock": true,
+    "onSale": true,
+    "createdAt": "2024-01-15T10:00:00.000Z",
+    "updatedAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_2",
+    "name": "Jordan 1 Retro High",
+    "brand": "Jordan",
+    "price": 170,
+    "description": "The Air Jordan 1 Retro High remakes the classic sneaker, giving you a fresh look with a familiar feel. Premium materials and accents give modern expression to an all-time favorite.",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Black/Red", "White/Blue", "Grey"],
+    "category": "men",
+    "stockQuantity": 35,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-14T10:00:00.000Z",
+    "updatedAt": "2024-01-14T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_3",
+    "name": "Yeezy Boost 350 V2",
+    "brand": "Adidas",
+    "price": 220,
+    "description": "The adidas Yeezy Boost 350 V2 features an upper composed of re-engineered Primeknit. The post-dyed monofilament side stripe is woven into the upper.",
+    "images": [
+      "https://images.unsplash.com/photo-1585664811087-47f65abbad64?w=500",
+      "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Cream White", "Black", "Zebra"],
+    "category": "men",
+    "stockQuantity": 25,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-13T10:00:00.000Z",
+    "updatedAt": "2024-01-13T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_4",
+    "name": "Chuck Taylor All Star",
+    "brand": "Converse",
+    "price": 65,
+    "description": "The Chuck Taylor All Star is an iconic sneaker that has been a staple in street style for decades. Classic canvas upper with a rubber toe cap and signature ankle patch.",
+    "images": [
+      "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=500",
+      "https://images.unsplash.com/photo-1600054800747-be294a6a0d26?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+    "colors": ["Black", "White", "Red", "Navy"],
+    "category": "sneakers",
+    "stockQuantity": 100,
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2024-01-12T10:00:00.000Z",
+    "updatedAt": "2024-01-12T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_5",
+    "name": "Ultra Boost 21",
+    "brand": "Adidas",
+    "price": 180,
+    "description": "The adidas Ultraboost 21 features a reimagined Boost midsole that delivers incredible energy return. The Primeknit+ upper adapts to your foot for a comfortable fit.",
+    "images": [
+      "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=500",
+      "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Core Black", "White", "Grey"],
+    "category": "running",
+    "stockQuantity": 40,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-11T10:00:00.000Z",
+    "updatedAt": "2024-01-11T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_6",
+    "name": "React Infinity Run",
+    "brand": "Nike",
+    "price": 160,
+    "description": "The Nike React Infinity Run Flyknit is designed to help reduce injury and keep you on the run. More foam and improved upper details provide a secure and cushioned feel.",
+    "images": [
+      "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/45544e10-1e4c-437d-8340-dc4e9a9fbead/react-infinity-run-flyknit-3-road-running-shoes-sqDvTF.png",
+      "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/45544e10-1e4c-437d-8340-dc4e9a9fbead/react-infinity-run-flyknit-3-road-running-shoes-sqDvTF.png"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Black/White", "Blue", "Pink"],
+    "category": "running",
+    "stockQuantity": 45,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-10T10:00:00.000Z",
+    "updatedAt": "2024-01-10T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_7",
+    "name": "Puma RS-X",
+    "brand": "Puma",
+    "price": 110,
+    "description": "The PUMA RS-X brings back the chunky sneaker trend with bold colors and a retro-futuristic design. Features running system technology from the 1980s.",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "https://images.unsplash.com/photo-1561909848-977d0617f275?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["White/Blue", "Black", "Multi-color"],
+    "category": "lifestyle",
+    "stockQuantity": 30,
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2024-01-09T10:00:00.000Z",
+    "updatedAt": "2024-01-09T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_8",
+    "name": "New Balance 990v5",
+    "brand": "New Balance",
+    "price": 175,
+    "description": "The 990v5 is a premium running shoe that combines classic design with modern technology. Made in USA with ENCAP midsole cushioning for superior support.",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=500",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["Grey", "Navy", "Black"],
+    "category": "running",
+    "stockQuantity": 35,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-08T10:00:00.000Z",
+    "updatedAt": "2024-01-08T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_9",
+    "name": "Air Force 1",
+    "brand": "Nike",
+    "price": 90,
+    "description": "The Nike Air Force 1 '07 brings fresh details to the classic b-ball icon. Crisp leather upper with perforations and subtle branding for timeless style.",
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=500",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+    "colors": ["White", "Black", "Triple White"],
+    "category": "lifestyle",
+    "stockQuantity": 80,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-07T10:00:00.000Z",
+    "updatedAt": "2024-01-07T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_10",
+    "name": "Old Skool",
+    "brand": "Vans",
+    "price": 65,
+    "description": "The Vans Old Skool is a classic skate shoe with durable canvas and suede uppers. Features the iconic side stripe and a padded collar for comfort.",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500",
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+    "colors": ["Black/White", "Navy", "Checkerboard"],
+    "category": "sneakers",
+    "stockQuantity": 60,
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2024-01-06T10:00:00.000Z",
+    "updatedAt": "2024-01-06T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_11",
+    "name": "Zoom Freak 3",
+    "brand": "Nike",
+    "price": 120,
+    "description": "The Zoom Freak 3 is Giannis's signature shoe built for his unique playing style. Features responsive cushioning and a secure fit for explosive movements on the court.",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=500",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12", "13"],
+    "colors": ["Multi-color", "Black", "White"],
+    "category": "basketball",
+    "stockQuantity": 25,
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2024-01-05T10:00:00.000Z",
+    "updatedAt": "2024-01-05T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_12",
+    "name": "Stan Smith",
+    "brand": "Adidas",
+    "price": 85,
+    "description": "The adidas Stan Smith is a timeless tennis shoe with a clean, minimal design. Premium leather upper with perforated 3-Stripes and iconic heel tab.",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+    "colors": ["White/Green", "White/Navy", "All White"],
+    "category": "lifestyle",
+    "stockQuantity": 70,
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2024-01-04T10:00:00.000Z",
+    "updatedAt": "2024-01-04T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_13",
+    "name": "Air Force 1 '07",
+    "brand": "Nike",
+    "price": 90,
+    "originalPrice": 120,
+    "discount": 25,
+    "description": "🔥 SALE! Was $120, now only $90! Save $30 (25% OFF) 🔥 The radiance lives on in the Nike Air Force 1 '07, the basketball original that puts a fresh spin on what you know best.",
+    "images": [
+      "https://static.nike.com/a/images/t_PDP_864_v1/f_auto,q_auto:eco/awjogtdnqxniqqk0wpgf/air-force-1-07-mens-shoes-KkLcGR.png",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500"
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": ["White", "Black", "Red"],
+    "category": "men",
+    "stockQuantity": 40,
+    "featured": false,
+    "inStock": true,
+    "onSale": true,
+    "createdAt": "2024-01-20T10:00:00.000Z",
+    "updatedAt": "2024-01-20T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_14",
+    "name": "Air Max 90",
+    "brand": "Nike",
+    "price": 120,
+    "description": "The Nike Air Max 90 stays true to its OG running roots with the iconic Waffle outsole, stitched overlays and classic TPU accents.",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11"],
+    "colors": ["White/Red", "Black/White", "Grey"],
+    "category": "women",
+    "stockQuantity": 30,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-19T10:00:00.000Z",
+    "updatedAt": "2024-01-19T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_15",
+    "name": "Blazer Mid '77",
+    "brand": "Nike",
+    "price": 85,
+    "originalPrice": 110,
+    "discount": 23,
+    "description": "🔥 SALE! Was $110, now only $85! Save $25 (23% OFF) 🔥 The Nike Blazer Mid '77 delivers a classic look that's always in style.",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=500"
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11"],
+    "colors": ["White", "Black", "Navy"],
+    "category": "women",
+    "stockQuantity": 25,
+    "featured": false,
+    "inStock": true,
+    "onSale": true,
+    "createdAt": "2024-01-18T10:00:00.000Z",
+    "updatedAt": "2024-01-18T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_16",
+    "name": "Air Jordan 1 Low",
+    "brand": "Jordan",
+    "price": 95,
+    "description": "The Air Jordan 1 Low offers a clean, low-top look of the iconic AJ1. It's crafted with premium materials and classic colorways.",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=500"
+    ],
+    "sizes": ["4", "5", "6", "7", "8", "9"],
+    "colors": ["White/Red", "Black/White", "Grey"],
+    "category": "kids",
+    "stockQuantity": 50,
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2024-01-17T10:00:00.000Z",
+    "updatedAt": "2024-01-17T10:00:00.000Z"
+  },
+  {
+    "_id": "prod_17",
+    "name": "Air Max 270 React",
+    "brand": "Nike",
+    "price": 160,
+    "originalPrice": 200,
+    "discount": 20,
+    "description": "🔥 SALE! Was $200, now only $160! Save $40 (20% OFF) 🔥 The Nike Air Max 270 React delivers visible cushioning under every step.",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500"
+    ],
+    "sizes": ["4", "5", "6", "7", "8", "9"],
+    "colors": ["Black", "White", "Blue"],
+    "category": "kids",
+    "stockQuantity": 35,
+    "featured": false,
+    "inStock": true,
+    "onSale": true,
+    "createdAt": "2024-01-16T10:00:00.000Z",
+    "updatedAt": "2024-01-16T10:00:00.000Z"
+  }
+]
